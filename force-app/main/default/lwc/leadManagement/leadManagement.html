@@ -1,0 +1,37 @@
+<template>
+
+    <lightning-card
+        title="Lead Management System"
+        icon-name="standard:lead">
+
+        <div class="slds-p-around_medium">
+
+            <!-- SEARCH BOX -->
+            <lightning-input
+                type="search"
+                label="Search Lead"
+                placeholder="Enter lead name or company"
+                value={searchKey}
+                onchange={handleSearchChange}>
+            </lightning-input>
+
+            <!-- LEAD TABLE -->
+            <div class="slds-m-top_medium">
+
+                <template if:true={leads}>
+
+                    <lightning-datatable
+                        key-field="Id"
+                        data={leads}
+                        columns={columns}>
+                    </lightning-datatable>
+
+                </template>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>
