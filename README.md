@@ -1,58 +1,145 @@
-# Salesforce DX Project
+# Salesforce Lead Management System
 
-Salesforce DX is a development approach that brings source-driven development, team collaboration, and continuous integration to the Salesforce Platform. Instead of working directly in an org through a web browser, you work with metadata as source files in a local DX project, track changes in version control, and deploy through automated processes.
+## 📌 Project Overview
 
-This project template gets you started with the tools and structure you need to build Salesforce applications using source control, scratch orgs, and the Salesforce CLI.
+The Salesforce Lead Management System is a CRM-based application developed using Salesforce Sales Cloud. It helps organizations manage potential customers (leads), track their progress, assign leads to users, and convert qualified leads into business opportunities.
 
-## Prerequisites
+The main objective of this project is to simplify lead management, reduce manual work, and improve the sales process through automation.
 
-Before you start, make sure you have:
+## 🎯 Project Objectives
 
-- **Salesforce CLI** - Download from [developer.salesforce.com/tools/salesforcecli](https://developer.salesforce.com/tools/salesforcecli). See [Install Salesforce CLI](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm) for details.
-- **VS Code with Salesforce Extension Pack** - See [Installation Instructions](https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/install.html) for details. Includes the Agentforce Vibes extension.
-- **A development org** - Sign up for a free Developer Edition org [here](https://developer.salesforce.com/signup).
-- **Dev Hub enabled** (optional, required to create scratch orgs) - You can enable Dev Hub in your development org under Setup > Dev Hub.  See [Provide Developers Access to Salesforce DX Tools](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_setup_dx_tools.htm).
+- Manage and organize customer leads.
+- Track lead status throughout the sales process.
+- Assign leads to appropriate users.
+- Automate lead-related business processes.
+- Maintain data accuracy using validation rules.
+- Generate reports and dashboards to monitor lead performance.
 
-## Project Structure
+## 🛠️ Technologies Used
 
-Your DX project follows this structure:
+- Salesforce CRM (Sales Cloud)
+- Apex Programming
+- Apex Triggers
+- SOQL (Salesforce Object Query Language)
+- Lightning Web Components (LWC)
+- Salesforce Flow
+- Validation Rules
+- Reports and Dashboards
 
-- **`force-app/main/default/`** - Your metadata source files live in this default package directory. You can configure additional package directories in the `sfdx-project.json` file.
-- **`config/`** - Scratch org definitions and project settings
-- **`scripts/`** - Automation scripts for common tasks
-- **`sfdx-project.json`** - Project manifest that defines package directories, namespace, API version, and other project-level settings
+## ✨ Key Features
 
-See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm).
+### 1. Lead Management
+- Create, view, update, and manage leads.
+- Store customer information such as name, email, phone, and company.
+- Track lead status and source.
 
-## Get Started
+### 2. Lead Assignment
+- Assign leads to appropriate sales representatives.
+- Manage lead ownership.
+- Improve lead distribution and tracking.
 
-Ready to start developing? The [Get Started with Salesforce DX](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_get_started_dx.htm) guide walks you through your first project, from creating a scratch org to creating a simple Apex class or LWC to deploying your code to a sandbox.
+### 3. Lead Tracking
+- Monitor lead progress through different stages.
+- Track qualified and unqualified leads.
+- Maintain organized lead records.
 
-## Common Salesforce CLI Commands
+### 4. Automation
+- Automate business processes using Salesforce Flow.
+- Use Apex Triggers for record-based operations.
+- Reduce repetitive manual tasks.
 
-Here are common CLI commands that you'll use the most:
+### 5. Data Validation
+- Implement validation rules to maintain data accuracy.
+- Prevent incorrect or incomplete record entries.
 
-- `sf org login web`: Authorize an org
-- `sf org open`: Open your org in a browser
-- `sf org create scratch`: Create a scratch org
-- `sf project deploy start`: Deploy metadata to your org
-- `sf project retrieve start`: Retrieve metadata from your org
-- `sf template generate <artifact>`: Scaffold new components, such as Apex classes and triggers, LWC components, Lightning apps, and more
-- `sf apex <command>`: Run Apex tests, run anonymous Apex blocks, and view logs
-- `sf data <command>`: Work with test data
-- `sf alias <command>`: Manage org aliases
-- `sf config <command>`: Configure CLI settings
+### 6. Lead Conversion
+- Convert qualified leads into Accounts, Contacts, and Opportunities.
 
-## Use Agentforce Vibes to Build Lightning Apps
+### 7. Reports and Dashboards
+- Monitor total leads.
+- Analyze lead status and sources.
+- Track lead conversion performance.
 
-Transform your ideas into custom Lightning apps that extend CRM workflows directly in Lightning Experience. Through natural conversations with Agentforce Vibes, implement custom objects and fields, complex business logic, and dynamic UI components. See [Build a Lightning App Using Agentforce Vibes](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/lexapp-overview.html).
+## 🏗️ Salesforce Components
 
-## Additional Resources
+| Component | Purpose |
+|---|---|
+| Standard Lead Object | Store potential customer information |
+| Apex Classes | Implement business logic |
+| Apex Triggers | Automate record operations |
+| SOQL | Retrieve lead records |
+| Lightning Web Components | Build interactive user interfaces |
+| Salesforce Flow | Automate business processes |
+| Validation Rules | Maintain data accuracy |
+| Reports & Dashboards | Analyze lead performance |
 
-- [Agentforce Vibes Developer Guide](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/einstein-overview.html)
-- [Salesforce CLI Installation Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/)
-- [Salesforce CLI Plugin Development Guide](https://developer.salesforce.com/docs/platform/salesforce-cli-plugin/guide/conceptual-overview.html)
-- [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
+## 📂 Project Structure
+
+```text
+Lead-Management-System/
+│
+├── force-app/
+│   └── main/
+│       └── default/
+│           ├── classes/
+│           ├── triggers/
+│           ├── lwc/
+│           ├── flows/
+│           ├── objects/
+│           ├── layouts/
+│           └── permissionsets/
+│
+├── screenshots/
+│
+├── sfdx-project.json
+└── README.md
+```
+
+## 🚀 Installation and Setup
+
+### Prerequisites
+
+- Salesforce Developer Edition Org
+- Visual Studio Code
+- Salesforce CLI
+- Salesforce Extension Pack
+
+### Setup Steps
+
+1. Clone or download this repository.
+2. Open the project in Visual Studio Code.
+3. Authorize your Salesforce Developer Org.
+4. Deploy the project source code.
+
+### Deploy to Salesforce
+
+```bash
+sf project deploy start
+```
+
+### Open Salesforce Org
+
+```bash
+sf org open
+```
+
+## 📸 Project Screenshots
+
+Add screenshots of your Lead Management System here.
+
+Example:
+
+<img width="1917" height="1034" alt="Screenshot 2026-12-17 181722" src="https://github.com/user-attachments/assets/793e5097-b876-4a9b-944f-8efff44d8221" />
+
+Dashboard 
+
+<img width="1919" height="1024" alt="Screenshot 2026-12-17 181854" src="https://github.com/user-attachments/assets/c6bcf88e-1ad7-4466-aa0f-d82fc405348b" />
+
+## 🔮 Future Enhancements
+
+- Advanced lead scoring.
+- Email notifications for lead assignments.
+- Improved dashboards and analytics.
+- Enhanced user interface using Lightning Web Components.
+- Integration with external applications.
 
